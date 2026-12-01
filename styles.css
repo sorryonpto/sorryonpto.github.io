@@ -481,3 +481,26 @@ section:not(.bg-green):not(.bg-navy) .quote{border-color:var(--line)}
   .guide-form-row{grid-template-columns:1fr}
   .guide-submit-btn{width:100%}
 }
+
+
+/* v5.4 seamless 3-slide landscape hero + eager desktop rendering */
+@keyframes slidefade3 {
+  0%   { opacity: 0; }
+  6%   { opacity: 1; }
+  33%  { opacity: 1; }
+  40%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+.hero-slides .slide {
+  animation: slidefade3 21s linear infinite !important;
+}
+.hero-slides .slide img {
+  animation: slidezoom 21s linear infinite !important;
+}
+.hero-slides .slide:nth-child(1), .hero-slides .slide:nth-child(1) img { animation-delay: -1.2s !important; }
+.hero-slides .slide:nth-child(2), .hero-slides .slide:nth-child(2) img { animation-delay: 5.8s !important; }
+.hero-slides .slide:nth-child(3), .hero-slides .slide:nth-child(3) img { animation-delay: 12.8s !important; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-slides .slide, .hero-slides .slide img { animation: none !important; }
+  .hero-slides .slide:nth-child(1) { opacity: 1 !important; }
+}
