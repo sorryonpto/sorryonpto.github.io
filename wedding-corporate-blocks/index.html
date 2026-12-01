@@ -106,33 +106,59 @@ OR Plausible: <script defer data-domain="sorryonpto.com" src="https://plausible.
       <p>Booking hotel blocks through me costs nothing extra (partner hotels pay the advisor).</p>
     </div>
     <div class="inquire-card">
-      <form class="inquire-form" action="https://api.web3forms.com/submit" method="POST" data-ajax="true">
+      <form class="inquire-form" id="block-inquiry-form" action="https://api.web3forms.com/submit" data-ajax-action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="e7c3a7e0-7c46-41b3-a65d-48ed4b90f57d">
         <input type="hidden" name="subject" value="New Wedding / Corporate Room Block Lead: Sorry on PTO">
         <input type="hidden" name="from_name" value="Sorry on PTO Website">
-        <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="form-row">
-          <label>Your name *<input type="text" name="name" required placeholder="First &amp; last name"></label>
-          <label>Email *<input type="email" name="email" required placeholder="you@company.com"></label>
+        <input type="hidden" name="page_source" value="Wedding &amp; Corporate Room Blocks Page">
+        <div class="hp-field" aria-hidden="true">
+          <label for="block-inquiry-form-honey">Leave this field blank</label>
+          <input type="checkbox" id="block-inquiry-form-honey" name="botcheck" tabindex="-1" autocomplete="off">
         </div>
         <div class="form-row">
-          <label>Block type *
-            <select name="block_type" required>
+          <div class="field">
+            <label for="block-name">Full Name *</label>
+            <input type="text" id="block-name" name="name" required autocomplete="name" placeholder="First &amp; last name">
+          </div>
+          <div class="field">
+            <label for="block-email">Email *</label>
+            <input type="email" id="block-email" name="email" required autocomplete="email" placeholder="you@company.com">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="block-type">Block Type *</label>
+            <select id="block-type" name="block_type" required>
               <option value="Wedding Room Block">Wedding Room Block</option>
               <option value="Corporate Retreat / Offsite">Corporate Retreat / Offsite</option>
               <option value="Conference / Event Block">Conference / Event Block</option>
               <option value="Milestone / Family Celebration">Milestone / Family Celebration</option>
             </select>
-          </label>
-          <label>Estimated rooms per night<input type="text" name="room_count" placeholder="e.g., 15 to 30 rooms"></label>
+          </div>
+          <div class="field">
+            <label for="block-rooms">Estimated Rooms per Night</label>
+            <input type="text" id="block-rooms" name="room_count" placeholder="e.g., 15 to 30 rooms">
+          </div>
         </div>
         <div class="form-row">
-          <label>City or destination *<input type="text" name="destination" required placeholder="e.g., Napa, Los Angeles, Scottsdale"></label>
-          <label>Target dates<input type="text" name="dates" placeholder="e.g., Oct 15 to 18, 2027"></label>
+          <div class="field">
+            <label for="block-city">City or Destination *</label>
+            <input type="text" id="block-city" name="destination" required placeholder="e.g., Napa, Los Angeles, Scottsdale">
+          </div>
+          <div class="field">
+            <label for="block-dates">Target Dates</label>
+            <input type="text" id="block-dates" name="dates" placeholder="e.g., Oct 15 to 18, 2027">
+          </div>
         </div>
-        <label>Nightly budget &amp; notes<textarea name="notes" rows="3" placeholder="Preferred hotel vibe, proximity to venue, meeting space needs, or anything helpful"></textarea></label>
-        <button class="btn" type="submit" style="width:100%">Request room block options</button>
-        <p class="form-status" aria-live="polite"></p>
+        <div class="field">
+          <label for="block-notes">Nightly Budget &amp; Notes</label>
+          <textarea id="block-notes" name="notes" rows="4" placeholder="Preferred hotel vibe, proximity to venue, meeting space needs, or anything helpful"></textarea>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Request room block options</button>
+          <p class="form-note">Direct to Vania at vania.quach@fora.travel. Booking costs nothing extra.</p>
+        </div>
+        <p class="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
