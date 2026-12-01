@@ -248,3 +248,80 @@ section:not(.bg-green):not(.bg-navy) .quote{border-color:var(--line)}
 .nav-desktop ul{gap:1.15rem}
 @media (max-width:1220px){.nav-desktop{display:none}.nav-mobile{display:block}}
 @media (max-width:1360px) and (min-width:1221px){.nav-desktop ul{gap:.8rem}.nav-desktop a{letter-spacing:.12em}}
+/* v5: desktop nav fit with Disney & Family + Plan your trip CTA */
+.nav-desktop ul{gap:1.05rem}
+@media (max-width:1260px){.nav-desktop{display:none}.nav-mobile{display:block}}
+@media (max-width:1380px) and (min-width:1261px){.nav-desktop ul{gap:.72rem}.nav-desktop a{letter-spacing:.11em;font-size:.69rem}}
+
+/* v5: credential hairline strip */
+.cred-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white);padding:1.15rem 0}
+.cred-list{display:flex;flex-wrap:wrap;justify-content:center;gap:.55rem 1.8rem;list-style:none;margin:0;padding:0}
+.cred-list li{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);display:inline-flex;align-items:center;gap:.55rem}
+.cred-list li::before{content:"";width:5px;height:5px;background:var(--sea-d);display:inline-block;flex-shrink:0}
+
+/* v5: Disney limited-time promo spotlight */
+.disney-promo{background:var(--ink);color:rgba(255,255,255,.88)}
+.disney-promo h2,.disney-promo h3{color:#fff}
+.disney-promo .eyebrow{color:var(--sea)}
+.promo-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.45rem .95rem;background:rgba(141,183,180,.16);border:1px solid rgba(141,183,180,.5);font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin:0 0 1.2rem}
+.promo-tiers{display:grid;gap:1.25rem;margin:2rem 0 1.8rem}
+@media (min-width:701px){.promo-tiers{grid-template-columns:1fr 1fr}}
+.promo-tier{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);padding:1.5rem 1.6rem}
+.promo-tier .tier-label{font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sea);margin:0 0 .55rem}
+.promo-tier .tier-val{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.2;color:#fff;margin:0 0 .5rem}
+.promo-tier p:last-child{margin:0;font-size:.94rem;color:rgba(255,255,255,.82)}
+.advisor-callout{border-left:3px solid var(--sea);background:rgba(255,255,255,.06);padding:1.2rem 1.4rem;margin:1.6rem 0 0}
+.advisor-callout p{margin:0;color:#fff;font-size:.98rem}
+.promo-fine{font-size:.85rem;color:rgba(255,255,255,.76);line-height:1.65;margin:1.2rem 0 0}
+
+/* v5: homepage compact promo callout */
+.home-promo-box{margin:1.6rem 0 0;padding:1.35rem 1.5rem;background:var(--ink);color:rgba(255,255,255,.88);border-left:3px solid var(--sea)}
+.home-promo-box .eyebrow{color:var(--sea);margin:0 0 .45rem}
+.home-promo-box h3{color:#fff;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.25;margin:0 0 .65rem}
+.home-promo-box ul{margin:0 0 .8rem;padding-left:1.15rem;font-size:.94rem}
+.home-promo-box li{margin:0 0 .35rem}
+.home-promo-box p{font-size:.88rem;color:rgba(255,255,255,.8);margin:0}
+
+/* v5: embedded inquiry form */
+.inquire-section{scroll-margin-top:5rem}
+.inquire-grid{display:grid;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+@media (min-width:901px){.inquire-grid{grid-template-columns:.92fr 1.08fr}}
+.inquire-panel{background:var(--white);border:1px solid var(--line);padding:clamp(1.5rem,4vw,2.6rem);box-shadow:0 18px 46px rgba(13,29,43,.06)}
+.inquire-panel h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--ink);margin:0 0 .35rem}
+.inquire-panel .form-sub{font-size:.92rem;color:var(--muted);margin:0 0 1.4rem}
+.form-row{display:grid;gap:1rem}
+@media (min-width:640px){.form-row{grid-template-columns:1fr 1fr}}
+.field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.field label{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:1rem;line-height:1.4;color:var(--ink);background:var(--white);border:1px solid rgba(13,29,43,.24);border-radius:0;padding:.78rem .9rem;min-height:48px;appearance:none;-webkit-appearance:none;transition:border-color .2s,box-shadow .2s}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%230D1D2B' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .95rem center;padding-right:2.4rem}
+.field textarea{min-height:112px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sea-d);box-shadow:0 0 0 3px rgba(44,103,108,.14)}
+.field input::placeholder,.field textarea::placeholder{color:#7B8590}
+.form-actions{display:flex;flex-direction:column;gap:.9rem;margin-top:.4rem}
+.form-actions .btn{width:100%;cursor:pointer}
+.form-actions .btn[disabled]{opacity:.7;cursor:wait}
+.form-status{display:none;padding:1rem 1.15rem;font-size:.95rem;line-height:1.5;margin-top:.5rem}
+.form-status.is-visible{display:block}
+.form-status.is-success{background:var(--mist);border-left:3px solid var(--sea-d);color:var(--ink)}
+.form-status.is-error{background:#FDF3F1;border-left:3px solid #A4453B;color:var(--ink)}
+.portal-note{margin:1.25rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.portal-note a{color:var(--sea-d);font-weight:600}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+
+/* Editorial reel & Asia media upgrades */
+.reel-wrap{display:flex;flex-direction:column;align-items:center}
+.reel-frame{width:100%;max-width:360px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#0D1D2B;box-shadow:0 22px 48px rgba(13,29,43,.14);position:relative}
+.reel-frame video{width:100%;height:100%;object-fit:cover;display:block}
+.reel-caption{margin:.75rem 0 0;font-size:.82rem;color:var(--muted);letter-spacing:.03em;text-align:center}
+.mini-editorial-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0 1.65rem}
+.mini-editorial-grid figure{margin:0}
+.mini-editorial-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block}
+.mini-editorial-grid figcaption{margin-top:.45rem;font-size:.8rem;color:var(--muted)}
+.wide-editorial-figure{margin:2rem 0}
+.wide-editorial-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.wide-editorial-figure figcaption{margin-top:.55rem;font-size:.84rem;color:var(--muted)}
+@media (max-width:860px){
+  .reel-frame{max-width:300px}
+}
