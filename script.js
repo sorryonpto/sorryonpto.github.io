@@ -220,3 +220,29 @@
     });
   });
 })();
+
+
+(function () {
+  var slides = document.querySelectorAll('.hero-slides .slide');
+  var dots = document.querySelectorAll('.hero-dots .hero-dot');
+  if (slides.length < 2) return;
+  var cur = 0;
+  var timer = null;
+  function show(idx) {
+    cur = (idx + slides.length) % slides.length;
+    slides.forEach(function (s, i) { s.classList.toggle('is-active', i === cur); });
+    dots.forEach(function (d, i) { d.classList.toggle('is-active', i === cur); });
+  }
+  function start() {
+    if (timer) clearInterval(timer);
+    timer = setInterval(function () { show(cur + 1); }, 4500);
+  }
+  dots.forEach(function (d) {
+    d.addEventListener('click', function () {
+      show(parseInt(d.getAttribute('data-slide') || '0', 10));
+      start();
+    });
+  });
+  show(0);
+  start();
+})();
