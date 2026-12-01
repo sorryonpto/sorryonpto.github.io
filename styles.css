@@ -325,3 +325,73 @@ section:not(.bg-green):not(.bg-navy) .quote{border-color:var(--line)}
 @media (max-width:860px){
   .reel-frame{max-width:300px}
 }
+
+
+/* v5.2 clean hero readability + unobstructed photos + tidy mobile menu */
+.hero::after, .hero::before {
+  background: linear-gradient(
+    to bottom,
+    rgba(13,24,36,0.42) 0%,
+    rgba(13,24,36,0.06) 24%,
+    rgba(13,24,36,0.04) 48%,
+    rgba(13,24,36,0.58) 74%,
+    rgba(13,24,36,0.88) 100%
+  ) !important;
+}
+.hero-copy {
+  padding: 2rem 0 clamp(2.8rem, 6vh, 4.5rem) !important;
+  max-width: 680px;
+}
+.hero-copy .eyebrow {
+  color: #fff !important;
+  opacity: 0.96 !important;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.55);
+  margin-bottom: 0.55rem;
+}
+.hero h1 {
+  color: #fff !important;
+  font-size: clamp(1.95rem, 4.4vw, 3.85rem) !important;
+  line-height: 1.08 !important;
+  max-width: 16ch !important;
+  text-shadow: 0 2px 18px rgba(0,0,0,0.55) !important;
+  margin-bottom: 0.55rem !important;
+}
+.hero .tag {
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem) !important;
+  text-shadow: 0 1px 12px rgba(0,0,0,0.55) !important;
+  margin-bottom: 1rem !important;
+}
+.hero .btn-row {
+  gap: 0.65rem !important;
+}
+.hero .btn-ghost {
+  background: rgba(13,24,36,0.45) !important;
+  border-color: rgba(255,255,255,0.85) !important;
+  backdrop-filter: blur(4px);
+}
+@media (max-width: 700px) {
+  .hero { min-height: 88svh !important; }
+  .hero-copy { padding: 1.5rem 0 2.6rem !important; }
+  .hero h1 { font-size: 1.9rem !important; max-width: 15ch !important; }
+  .hero .btn-row { flex-direction: row; flex-wrap: wrap; }
+  .hero .btn { padding: 0.72rem 1.1rem !important; font-size: 0.76rem !important; }
+  .slide figcaption { bottom: 0.85rem !important; font-size: 0.7rem !important; opacity: 0.8 !important; }
+}
+.nav-mobile nav {
+  border-radius: 14px;
+  padding: 0.9rem 1.25rem 1.1rem !important;
+  width: min(260px, 82vw) !important;
+}
+.nav-mobile li a:not(.btn) {
+  padding: 0.72rem 0 !important;
+  font-size: 0.98rem !important;
+}
+.nav-mobile li:last-child {
+  margin-top: 0.65rem;
+}
+.nav-mobile li .btn {
+  width: 100%;
+  text-align: center;
+}
